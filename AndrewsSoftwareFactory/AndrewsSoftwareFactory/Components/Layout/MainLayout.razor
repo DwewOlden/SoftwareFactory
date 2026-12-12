@@ -1,21 +1,27 @@
 ﻿@inherits LayoutComponentBase
 
 <div class="page">
-    
-
     <main>
-        <div class="top-row">
-            <a href="https://learn.microsoft.com/aspnet/core/" target="_blank">About</a>
-        </div>
+
+        <header class="nhsuk-header">
+            <div class="nhsuk-width-container">
+                <div class="nhsuk-header__container">
+                    <div class="nhsuk-header__logo">
+                        <a href="/" class="nhsuk-header__link">
+                            <span class="nhsuk-header__link-text">NHS.UK</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </header>
 
         <article class="content">
             @Body
         </article>
-    </main>
-</div>
 
-<div id="blazor-error-ui" data-nosnippet>
-    An unhandled error has occurred.
-    <a href="." class="reload">Reload</a>
-    <span class="dismiss">🗙</span>
+        <div class="nhsuk-footer">
+            hello
+        </div>
+
+    </main>
 </div>

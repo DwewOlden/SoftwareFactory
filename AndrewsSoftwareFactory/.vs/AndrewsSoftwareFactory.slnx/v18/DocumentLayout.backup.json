@@ -7,20 +7,24 @@
       "RelativeMoniker": "D:0:0:{641790BC-3D92-4091-A572-2D1801F70C9C}|AndrewsSoftwareFactory\\AndrewsSoftwareFactory.csproj|solutionrelative:andrewssoftwarefactory\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{641790BC-3D92-4091-A572-2D1801F70C9C}|AndrewsSoftwareFactory\\AndrewsSoftwareFactory.csproj|c:\\users\\andre\\source\\repos\\softwarefactory\\andrewssoftwarefactory\\andrewssoftwarefactory\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{641790BC-3D92-4091-A572-2D1801F70C9C}|AndrewsSoftwareFactory\\AndrewsSoftwareFactory.csproj|solutionrelative:andrewssoftwarefactory\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{641790BC-3D92-4091-A572-2D1801F70C9C}|AndrewsSoftwareFactory\\AndrewsSoftwareFactory.csproj|c:\\users\\andre\\source\\repos\\softwarefactory\\andrewssoftwarefactory\\andrewssoftwarefactory\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{641790BC-3D92-4091-A572-2D1801F70C9C}|AndrewsSoftwareFactory\\AndrewsSoftwareFactory.csproj|solutionrelative:andrewssoftwarefactory\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{641790BC-3D92-4091-A572-2D1801F70C9C}|AndrewsSoftwareFactory\\AndrewsSoftwareFactory.csproj|c:\\users\\andre\\source\\repos\\softwarefactory\\andrewssoftwarefactory\\andrewssoftwarefactory\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{641790BC-3D92-4091-A572-2D1801F70C9C}|AndrewsSoftwareFactory\\AndrewsSoftwareFactory.csproj|solutionrelative:andrewssoftwarefactory\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{641790BC-3D92-4091-A572-2D1801F70C9C}|AndrewsSoftwareFactory\\AndrewsSoftwareFactory.csproj|c:\\users\\andre\\source\\repos\\softwarefactory\\andrewssoftwarefactory\\andrewssoftwarefactory\\components\\pages\\error.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{641790BC-3D92-4091-A572-2D1801F70C9C}|AndrewsSoftwareFactory\\AndrewsSoftwareFactory.csproj|solutionrelative:andrewssoftwarefactory\\components\\pages\\error.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{641790BC-3D92-4091-A572-2D1801F70C9C}|AndrewsSoftwareFactory\\AndrewsSoftwareFactory.csproj|c:\\users\\andre\\source\\repos\\softwarefactory\\andrewssoftwarefactory\\andrewssoftwarefactory\\wwwroot\\nhsuk-frontend.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{641790BC-3D92-4091-A572-2D1801F70C9C}|AndrewsSoftwareFactory\\AndrewsSoftwareFactory.csproj|solutionrelative:andrewssoftwarefactory\\wwwroot\\nhsuk-frontend.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{641790BC-3D92-4091-A572-2D1801F70C9C}|AndrewsSoftwareFactory\\AndrewsSoftwareFactory.csproj|c:\\users\\andre\\source\\repos\\softwarefactory\\andrewssoftwarefactory\\andrewssoftwarefactory\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{641790BC-3D92-4091-A572-2D1801F70C9C}|AndrewsSoftwareFactory\\AndrewsSoftwareFactory.csproj|solutionrelative:andrewssoftwarefactory\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{641790BC-3D92-4091-A572-2D1801F70C9C}|AndrewsSoftwareFactory\\AndrewsSoftwareFactory.csproj|c:\\users\\andre\\source\\repos\\softwarefactory\\andrewssoftwarefactory\\andrewssoftwarefactory\\components\\layout\\mainlayout.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{641790BC-3D92-4091-A572-2D1801F70C9C}|AndrewsSoftwareFactory\\AndrewsSoftwareFactory.csproj|solutionrelative:andrewssoftwarefactory\\components\\layout\\mainlayout.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{641790BC-3D92-4091-A572-2D1801F70C9C}|AndrewsSoftwareFactory\\AndrewsSoftwareFactory.csproj|c:\\users\\andre\\source\\repos\\softwarefactory\\andrewssoftwarefactory\\andrewssoftwarefactory\\components\\layout\\reconnectmodal.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{641790BC-3D92-4091-A572-2D1801F70C9C}|AndrewsSoftwareFactory\\AndrewsSoftwareFactory.csproj|solutionrelative:andrewssoftwarefactory\\components\\layout\\reconnectmodal.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{641790BC-3D92-4091-A572-2D1801F70C9C}|AndrewsSoftwareFactory\\AndrewsSoftwareFactory.csproj|c:\\users\\andre\\source\\repos\\softwarefactory\\andrewssoftwarefactory\\andrewssoftwarefactory\\components\\pages\\weather.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -29,18 +33,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{8172950B-8DB9-D5D0-7B98-D92DA23867C4}|AndrewsSoftwareFactory.Client\\AndrewsSoftwareFactory.Client.csproj|c:\\users\\andre\\source\\repos\\softwarefactory\\andrewssoftwarefactory\\andrewssoftwarefactory.client\\pages\\counter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{8172950B-8DB9-D5D0-7B98-D92DA23867C4}|AndrewsSoftwareFactory.Client\\AndrewsSoftwareFactory.Client.csproj|solutionrelative:andrewssoftwarefactory.client\\pages\\counter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{641790BC-3D92-4091-A572-2D1801F70C9C}|AndrewsSoftwareFactory\\AndrewsSoftwareFactory.csproj|c:\\users\\andre\\source\\repos\\softwarefactory\\andrewssoftwarefactory\\andrewssoftwarefactory\\components\\layout\\reconnectmodal.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{641790BC-3D92-4091-A572-2D1801F70C9C}|AndrewsSoftwareFactory\\AndrewsSoftwareFactory.csproj|solutionrelative:andrewssoftwarefactory\\components\\layout\\reconnectmodal.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{641790BC-3D92-4091-A572-2D1801F70C9C}|AndrewsSoftwareFactory\\AndrewsSoftwareFactory.csproj|c:\\users\\andre\\source\\repos\\softwarefactory\\andrewssoftwarefactory\\andrewssoftwarefactory\\components\\layout\\mainlayout.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{641790BC-3D92-4091-A572-2D1801F70C9C}|AndrewsSoftwareFactory\\AndrewsSoftwareFactory.csproj|solutionrelative:andrewssoftwarefactory\\components\\layout\\mainlayout.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{641790BC-3D92-4091-A572-2D1801F70C9C}|AndrewsSoftwareFactory\\AndrewsSoftwareFactory.csproj|c:\\users\\andre\\source\\repos\\softwarefactory\\andrewssoftwarefactory\\andrewssoftwarefactory\\components\\layout\\navmenu.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{641790BC-3D92-4091-A572-2D1801F70C9C}|AndrewsSoftwareFactory\\AndrewsSoftwareFactory.csproj|solutionrelative:andrewssoftwarefactory\\components\\layout\\navmenu.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
     }
   ],
   "DocumentGroupContainers": [
@@ -50,7 +42,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 8,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
@@ -62,7 +54,77 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 3,
+              "Title": "nhsuk-frontend.css",
+              "DocumentMoniker": "C:\\Users\\Andre\\source\\repos\\SoftwareFactory\\AndrewsSoftwareFactory\\AndrewsSoftwareFactory\\wwwroot\\nhsuk-frontend.css",
+              "RelativeDocumentMoniker": "AndrewsSoftwareFactory\\wwwroot\\nhsuk-frontend.css",
+              "ToolTip": "C:\\Users\\Andre\\source\\repos\\SoftwareFactory\\AndrewsSoftwareFactory\\AndrewsSoftwareFactory\\wwwroot\\nhsuk-frontend.css",
+              "RelativeToolTip": "AndrewsSoftwareFactory\\wwwroot\\nhsuk-frontend.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-12-12T12:06:38.551Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.razor",
+              "DocumentMoniker": "C:\\Users\\Andre\\source\\repos\\SoftwareFactory\\AndrewsSoftwareFactory\\AndrewsSoftwareFactory\\Components\\App.razor",
+              "RelativeDocumentMoniker": "AndrewsSoftwareFactory\\Components\\App.razor",
+              "ToolTip": "C:\\Users\\Andre\\source\\repos\\SoftwareFactory\\AndrewsSoftwareFactory\\AndrewsSoftwareFactory\\Components\\App.razor",
+              "RelativeToolTip": "AndrewsSoftwareFactory\\Components\\App.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAmwBMAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-12T10:25:04.706Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "C:\\Users\\Andre\\source\\repos\\SoftwareFactory\\AndrewsSoftwareFactory\\AndrewsSoftwareFactory\\Components\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "AndrewsSoftwareFactory\\Components\\Layout\\MainLayout.razor",
+              "ToolTip": "C:\\Users\\Andre\\source\\repos\\SoftwareFactory\\AndrewsSoftwareFactory\\AndrewsSoftwareFactory\\Components\\Layout\\MainLayout.razor*",
+              "RelativeToolTip": "AndrewsSoftwareFactory\\Components\\Layout\\MainLayout.razor*",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAkwA8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-12T10:23:41.683Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\Users\\Andre\\source\\repos\\SoftwareFactory\\AndrewsSoftwareFactory\\AndrewsSoftwareFactory\\Components\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "AndrewsSoftwareFactory\\Components\\Pages\\Home.razor",
+              "ToolTip": "C:\\Users\\Andre\\source\\repos\\SoftwareFactory\\AndrewsSoftwareFactory\\AndrewsSoftwareFactory\\Components\\Pages\\Home.razor",
+              "RelativeToolTip": "AndrewsSoftwareFactory\\Components\\Pages\\Home.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-12T10:29:48.508Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainLayout.razor.css",
+              "DocumentMoniker": "C:\\Users\\Andre\\source\\repos\\SoftwareFactory\\AndrewsSoftwareFactory\\AndrewsSoftwareFactory\\Components\\Layout\\MainLayout.razor.css",
+              "RelativeDocumentMoniker": "AndrewsSoftwareFactory\\Components\\Layout\\MainLayout.razor.css",
+              "ToolTip": "C:\\Users\\Andre\\source\\repos\\SoftwareFactory\\AndrewsSoftwareFactory\\AndrewsSoftwareFactory\\Components\\Layout\\MainLayout.razor.css",
+              "RelativeToolTip": "AndrewsSoftwareFactory\\Components\\Layout\\MainLayout.razor.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-12-12T10:25:12.998Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "ReconnectModal.razor",
               "DocumentMoniker": "C:\\Users\\Andre\\source\\repos\\SoftwareFactory\\AndrewsSoftwareFactory\\AndrewsSoftwareFactory\\Components\\Layout\\ReconnectModal.razor",
               "RelativeDocumentMoniker": "AndrewsSoftwareFactory\\Components\\Layout\\ReconnectModal.razor",
@@ -76,49 +138,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "NavMenu.razor",
-              "DocumentMoniker": "C:\\Users\\Andre\\source\\repos\\SoftwareFactory\\AndrewsSoftwareFactory\\AndrewsSoftwareFactory\\Components\\Layout\\NavMenu.razor",
-              "RelativeDocumentMoniker": "AndrewsSoftwareFactory\\Components\\Layout\\NavMenu.razor",
-              "ToolTip": "C:\\Users\\Andre\\source\\repos\\SoftwareFactory\\AndrewsSoftwareFactory\\AndrewsSoftwareFactory\\Components\\Layout\\NavMenu.razor",
-              "RelativeToolTip": "AndrewsSoftwareFactory\\Components\\Layout\\NavMenu.razor",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-12T10:23:51.626Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "App.razor",
-              "DocumentMoniker": "C:\\Users\\Andre\\source\\repos\\SoftwareFactory\\AndrewsSoftwareFactory\\AndrewsSoftwareFactory\\Components\\App.razor",
-              "RelativeDocumentMoniker": "AndrewsSoftwareFactory\\Components\\App.razor",
-              "ToolTip": "C:\\Users\\Andre\\source\\repos\\SoftwareFactory\\AndrewsSoftwareFactory\\AndrewsSoftwareFactory\\Components\\App.razor",
-              "RelativeToolTip": "AndrewsSoftwareFactory\\Components\\App.razor",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-12T10:25:04.706Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "Counter.razor",
-              "DocumentMoniker": "C:\\Users\\Andre\\source\\repos\\SoftwareFactory\\AndrewsSoftwareFactory\\AndrewsSoftwareFactory.Client\\Pages\\Counter.razor",
-              "RelativeDocumentMoniker": "AndrewsSoftwareFactory.Client\\Pages\\Counter.razor",
-              "ToolTip": "C:\\Users\\Andre\\source\\repos\\SoftwareFactory\\AndrewsSoftwareFactory\\AndrewsSoftwareFactory.Client\\Pages\\Counter.razor",
-              "RelativeToolTip": "AndrewsSoftwareFactory.Client\\Pages\\Counter.razor",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-12T10:23:32.982Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
               "Title": "Weather.razor",
               "DocumentMoniker": "C:\\Users\\Andre\\source\\repos\\SoftwareFactory\\AndrewsSoftwareFactory\\AndrewsSoftwareFactory\\Components\\Pages\\Weather.razor",
               "RelativeDocumentMoniker": "AndrewsSoftwareFactory\\Components\\Pages\\Weather.razor",
@@ -132,71 +152,15 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Error.razor",
-              "DocumentMoniker": "C:\\Users\\Andre\\source\\repos\\SoftwareFactory\\AndrewsSoftwareFactory\\AndrewsSoftwareFactory\\Components\\Pages\\Error.razor",
-              "RelativeDocumentMoniker": "AndrewsSoftwareFactory\\Components\\Pages\\Error.razor",
-              "ToolTip": "C:\\Users\\Andre\\source\\repos\\SoftwareFactory\\AndrewsSoftwareFactory\\AndrewsSoftwareFactory\\Components\\Pages\\Error.razor",
-              "RelativeToolTip": "AndrewsSoftwareFactory\\Components\\Pages\\Error.razor",
+              "DocumentIndex": 7,
+              "Title": "Counter.razor",
+              "DocumentMoniker": "C:\\Users\\Andre\\source\\repos\\SoftwareFactory\\AndrewsSoftwareFactory\\AndrewsSoftwareFactory.Client\\Pages\\Counter.razor",
+              "RelativeDocumentMoniker": "AndrewsSoftwareFactory.Client\\Pages\\Counter.razor",
+              "ToolTip": "C:\\Users\\Andre\\source\\repos\\SoftwareFactory\\AndrewsSoftwareFactory\\AndrewsSoftwareFactory.Client\\Pages\\Counter.razor",
+              "RelativeToolTip": "AndrewsSoftwareFactory.Client\\Pages\\Counter.razor",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-12T10:25:05Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "MainLayout.razor",
-              "DocumentMoniker": "C:\\Users\\Andre\\source\\repos\\SoftwareFactory\\AndrewsSoftwareFactory\\AndrewsSoftwareFactory\\Components\\Layout\\MainLayout.razor",
-              "RelativeDocumentMoniker": "AndrewsSoftwareFactory\\Components\\Layout\\MainLayout.razor",
-              "ToolTip": "C:\\Users\\Andre\\source\\repos\\SoftwareFactory\\AndrewsSoftwareFactory\\AndrewsSoftwareFactory\\Components\\Layout\\MainLayout.razor*",
-              "RelativeToolTip": "AndrewsSoftwareFactory\\Components\\Layout\\MainLayout.razor*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-12T10:23:41.683Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Home.razor",
-              "DocumentMoniker": "C:\\Users\\Andre\\source\\repos\\SoftwareFactory\\AndrewsSoftwareFactory\\AndrewsSoftwareFactory\\Components\\Pages\\Home.razor",
-              "RelativeDocumentMoniker": "AndrewsSoftwareFactory\\Components\\Pages\\Home.razor",
-              "ToolTip": "C:\\Users\\Andre\\source\\repos\\SoftwareFactory\\AndrewsSoftwareFactory\\AndrewsSoftwareFactory\\Components\\Pages\\Home.razor",
-              "RelativeToolTip": "AndrewsSoftwareFactory\\Components\\Pages\\Home.razor",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-12T10:29:48.508Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "MainLayout.razor.css",
-              "DocumentMoniker": "C:\\Users\\Andre\\source\\repos\\SoftwareFactory\\AndrewsSoftwareFactory\\AndrewsSoftwareFactory\\Components\\Layout\\MainLayout.razor.css",
-              "RelativeDocumentMoniker": "AndrewsSoftwareFactory\\Components\\Layout\\MainLayout.razor.css",
-              "ToolTip": "C:\\Users\\Andre\\source\\repos\\SoftwareFactory\\AndrewsSoftwareFactory\\AndrewsSoftwareFactory\\Components\\Layout\\MainLayout.razor.css",
-              "RelativeToolTip": "AndrewsSoftwareFactory\\Components\\Layout\\MainLayout.razor.css",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAlwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-12-12T10:25:12.998Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "NavMenu.razor.css",
-              "DocumentMoniker": "C:\\Users\\Andre\\source\\repos\\SoftwareFactory\\AndrewsSoftwareFactory\\AndrewsSoftwareFactory\\Components\\Layout\\NavMenu.razor.css",
-              "RelativeDocumentMoniker": "AndrewsSoftwareFactory\\Components\\Layout\\NavMenu.razor.css",
-              "ToolTip": "C:\\Users\\Andre\\source\\repos\\SoftwareFactory\\AndrewsSoftwareFactory\\AndrewsSoftwareFactory\\Components\\Layout\\NavMenu.razor.css",
-              "RelativeToolTip": "AndrewsSoftwareFactory\\Components\\Layout\\NavMenu.razor.css",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAlwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-12-12T10:25:12.495Z",
+              "WhenOpened": "2026-12-12T10:23:32.982Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             }

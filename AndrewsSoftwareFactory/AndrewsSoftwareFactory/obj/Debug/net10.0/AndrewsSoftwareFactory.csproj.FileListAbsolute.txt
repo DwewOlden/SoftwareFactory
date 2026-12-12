@@ -43,7 +43,6 @@ C:\Users\Andre\source\repos\SoftwareFactory\AndrewsSoftwareFactory\AndrewsSoftwa
 C:\Users\Andre\source\repos\SoftwareFactory\AndrewsSoftwareFactory\AndrewsSoftwareFactory\obj\Debug\net10.0\jsmodules\jsmodules.build.manifest.json
 C:\Users\Andre\source\repos\SoftwareFactory\AndrewsSoftwareFactory\AndrewsSoftwareFactory\obj\Debug\net10.0\scopedcss\scopedcss.cache
 C:\Users\Andre\source\repos\SoftwareFactory\AndrewsSoftwareFactory\AndrewsSoftwareFactory\obj\Debug\net10.0\scopedcss\Components\Layout\MainLayout.razor.rz.scp.css
-C:\Users\Andre\source\repos\SoftwareFactory\AndrewsSoftwareFactory\AndrewsSoftwareFactory\obj\Debug\net10.0\scopedcss\Components\Layout\NavMenu.razor.rz.scp.css
 C:\Users\Andre\source\repos\SoftwareFactory\AndrewsSoftwareFactory\AndrewsSoftwareFactory\obj\Debug\net10.0\scopedcss\Components\Layout\ReconnectModal.razor.rz.scp.css
 C:\Users\Andre\source\repos\SoftwareFactory\AndrewsSoftwareFactory\AndrewsSoftwareFactory\obj\Debug\net10.0\scopedcss\bundle\AndrewsSoftwareFactory.styles.css
 C:\Users\Andre\source\repos\SoftwareFactory\AndrewsSoftwareFactory\AndrewsSoftwareFactory\obj\Debug\net10.0\scopedcss\projectbundle\AndrewsSoftwareFactory.bundle.scp.css
@@ -64,7 +63,7 @@ C:\Users\Andre\source\repos\SoftwareFactory\AndrewsSoftwareFactory\AndrewsSoftwa
 C:\Users\Andre\source\repos\SoftwareFactory\AndrewsSoftwareFactory\AndrewsSoftwareFactory\obj\Debug\net10.0\AndrewsSoftwareFactory.sourcelink.json
 C:\Users\Andre\source\repos\SoftwareFactory\AndrewsSoftwareFactory\AndrewsSoftwareFactory\obj\Debug\net10.0\compressed\xfms5vrazk-{0}-69gtqladhm-69gtqladhm.gz
 C:\Users\Andre\source\repos\SoftwareFactory\AndrewsSoftwareFactory\AndrewsSoftwareFactory\obj\Debug\net10.0\compressed\o4u4tfdmyc-{0}-0syq2vmvi6-0syq2vmvi6.gz
-C:\Users\Andre\source\repos\SoftwareFactory\AndrewsSoftwareFactory\AndrewsSoftwareFactory\obj\Debug\net10.0\compressed\53dwznucid-{0}-bxx7ycfpc2-bxx7ycfpc2.gz
-C:\Users\Andre\source\repos\SoftwareFactory\AndrewsSoftwareFactory\AndrewsSoftwareFactory\obj\Debug\net10.0\compressed\s3r4zah91t-{0}-bxx7ycfpc2-bxx7ycfpc2.gz
 C:\Users\Andre\source\repos\SoftwareFactory\AndrewsSoftwareFactory\AndrewsSoftwareFactory\obj\Debug\net10.0\compressed\tto1qze62w-{0}-x5zb4j4trt-x5zb4j4trt.gz
 C:\Users\Andre\source\repos\SoftwareFactory\AndrewsSoftwareFactory\AndrewsSoftwareFactory\obj\Debug\net10.0\compressed\k3hbr3n55b-{0}-etbebp8dbs-etbebp8dbs.gz
+C:\Users\Andre\source\repos\SoftwareFactory\AndrewsSoftwareFactory\AndrewsSoftwareFactory\obj\Debug\net10.0\compressed\53dwznucid-{0}-46bk75eg95-46bk75eg95.gz
+C:\Users\Andre\source\repos\SoftwareFactory\AndrewsSoftwareFactory\AndrewsSoftwareFactory\obj\Debug\net10.0\compressed\s3r4zah91t-{0}-46bk75eg95-46bk75eg95.gz
