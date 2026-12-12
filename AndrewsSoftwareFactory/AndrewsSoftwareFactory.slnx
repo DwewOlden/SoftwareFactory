@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AndrewsSoftwareFactory.Client/AndrewsSoftwareFactory.Client.csproj" />
+  <Project Path="AndrewsSoftwareFactory/AndrewsSoftwareFactory.csproj" />
+</Solution>

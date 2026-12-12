@@ -1,0 +1,4 @@
+wwwroot\appsettings.Development.json
+wwwroot\appsettings.json
+C:\Users\Andre\source\repos\SoftwareFactory\AndrewsSoftwareFactory\AndrewsSoftwareFactory.Client\wwwroot\appsettings.Development.json
+C:\Users\Andre\source\repos\SoftwareFactory\AndrewsSoftwareFactory\AndrewsSoftwareFactory.Client\wwwroot\appsettings.json
