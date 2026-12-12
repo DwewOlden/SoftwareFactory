@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AndrewsSoftwareFactory.Client")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+03ae42ef8c8acb1ca6dfef91eb5fc64d76fe9a91")]
 [assembly: System.Reflection.AssemblyProductAttribute("AndrewsSoftwareFactory.Client")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AndrewsSoftwareFactory.Client")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
